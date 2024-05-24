@@ -13,7 +13,7 @@
 - [기능 명세](기능명세)
 - [API 명세](https://bremen-musicians.github.io/#api-_)
 - [기록](기록)
-  + [MapStruct에서 Boolean 필드 매핑 문제](MapStruct에서 Boolean 필드 매핑 문제)
+  + [MapStruct에서 Boolean 필드 매핑 문제](MapStruct에서-Boolean-필드-매핑-문제)
   + [테스트 하는데 MOCK이 이상하게 작동한다](테스트-하는데-MOCK이-이상하게-작동한다)
 - [회고](회고)
 
