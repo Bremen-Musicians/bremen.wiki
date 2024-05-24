@@ -29,7 +29,7 @@
 ## [기능명세](기능명세)
 구현한 기능에 대한 명세를 담았습니다.
 
-## [API명세](API명세)
+## [API명세](https://bremen-musicians.github.io/#api-_)
 Back End에서 제공하는 API에 대한 명세를 담았습니다.
 
 ## [기록](기록)
