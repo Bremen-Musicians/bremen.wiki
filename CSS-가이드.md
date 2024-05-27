@@ -2,17 +2,17 @@
 ### Sass+module
 **Sass(Syntactically Awesome Style Sheets)**
 - CSS pre-processor
-    - CSS를 확장하는 스크립팅 언어( 컴파일러를 통해 브라우저에서 사용할 수 있는 css 형태로 변환됨)
-    - 복잡한 작업 쉽게 할 수 있게 해줌
-    - 코드 재활용성 높임
-    - 코드 가독성 높임 → 유지보수 용이
+    - CSS를 확장하는 스크립팅 언어( 컴파일러를 통해 브라우저에서 사용할 수 있는 css 형태로 변환된다.)
+    - 복잡한 작업 쉽게 할 수 있게 해준다.
+    - 코드 재활용성을 높인다.
+    - 코드 가독성 높여서 유지보수가 용이하다.
 - SCSS
-    - Sass 버전 3이상부터 주 문법 .scss로 변경
-    - css의 상위 집합
-        - css와 동일한 문법
-        - SASS 기능 추가
+    - Sass 버전 3이상부터 주 문법이 .scss로 변경되었다.
+    - css의 상위 집합이다.
+        - css와 동일한 문법이다.
+        - SASS 기능이 추가 되었다.
             - 1.변수(`$` 사용)
-                - 변수 범위 존재→ 전역 사용시 `!global` 이용
+                - 변수 범위가 존재하고, 전역 사용시 `!global`을 이용한다.
                 
                 ```scss
                 //ex
@@ -37,9 +37,9 @@
                 ```
                 
             - 2.수학 연산자
-                - `+`, `-`, `/`, `*`, `%`, `==`, `!=` 사용가능
-                - `+`, `-` 사용시 단위 통일 필요
-                    - calc() 사용시 가능
+                - `+`, `-`, `/`, `*`, `%`, `==`, `!=` 사용가능하다.
+                - `+`, `-` 사용 시 단위 통일이 필요하다.
+                    - calc() 사용 시 가능하다.
                 
                 ```scss
                 .container { width: 100%; }
@@ -64,7 +64,7 @@
                 ```
                 
             - 4.중첩
-                - 중첩 최대 2~3회까지만
+                - 중첩 최대 2~3회까지만 가능하다.
                 
                 ```scss
                 a {
@@ -81,7 +81,7 @@
                 
             - 5.Import(불러오기)
             `@import "layout.scss";`
-                - .scss없어도 가능
+                - .scss 없어도 가능하다.
             - 6.Extend(상속)
                 
                 ```scss
@@ -108,9 +108,9 @@
                 ```
                 
             - 7.Mixin
-                - extend와 비슷 but argument(인수)를 받을 수 있음
-                - mixin선언 시 `@mixin` directive 사용
-                - 사용시 `@include` directive 사용
+                - extend와 비슷하지만 argument(인수)를 받을 수 있다.
+                - mixin선언 시 `@mixin` directive를 사용할 수 있다.
+                - 사용 시 `@include` directive 사용할 수 있다.
                 
                 ```scss
                 @mixin media($queryString){
@@ -137,7 +137,7 @@
                 ```
                 
             - 8.Function
-                - function `@return` directive를 통해 값 반환
+                - function `@return` directive를 통해 값을 반환한다.
                 
                 ```scss
                 @function calc-percent($target, $container) {
@@ -157,8 +157,8 @@
                 }
                 ```
 **Module**
-- .module.scss or .module.css 사용
-- 컴포넌트에 css파일을 불러올 때, 클래스 이름들이 고유해짐 → 중복 걱정 없음(예를 들어 box.module.scss의 box와 table.module.scss의 box 구분 가능)
+- .module.scss or .module.css를 사용한다.
+- 컴포넌트에 css파일을 불러올 때, 클래스 이름들이 고유해진다. 따라서 중복 걱정이 없다.(예를 들어 box.module.scss의 box와 table.module.scss의 box 구분이 가능하다.)
     
     ```scss
     import {styles} from 'box.module.scss`;
@@ -171,8 +171,8 @@
     
 - Sass 문법 + 모듈의 고유한 이름 사용
 **styled-components**
-- CSS in JS(JS안에 CSS 작성)
-    - 비슷한 예시로 emotion과 styled-jsx 존재
+- CSS in JS(JS안에 CSS를 작성)
+    - 비슷한 예시로 emotion과 styled-jsx 존재한다.
 - props
     
     ```scss
@@ -192,7 +192,7 @@
     export default App;
     ```
     
-- polished(lighten(), darken()과 비슷)
+- polished(lighten(), darken()과 비슷하다.)
     - npm add polished
     
     ```scss
@@ -238,7 +238,7 @@
     export default Button;
     ```
     
-- dialog(주변 어둡게+모달)
+- dialog(주변 shadow + 모달)
     ```
     import React from 'react';
     import styled from 'styled-components';
@@ -298,3 +298,6 @@
 
     export default Dialog;
     ```
+
+## 출처
+[벨로퍼트와 함께 하는 모던 리액트](https://react.vlpt.us/styling/03-styled-components.html)
