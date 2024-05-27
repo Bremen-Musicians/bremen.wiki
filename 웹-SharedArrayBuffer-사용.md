@@ -1,8 +1,8 @@
 ## FFmpeg를 사용하기 위해서는 SharedArrayBuffer 사용 필요
 
-- 보안으로 인해 브라우저에서 막아 놓음
+- 보안으로 인해 브라우저에서 막아 놓았다.
 - 해결
-    - 미들웨어에 COEP, COOP 설정
+    - 미들웨어에 COEP, COOP 설정을 추가한다.
     
     ```tsx
     import {NextResponse} from 'next/server';
@@ -25,15 +25,15 @@
 
 ## 새로운 문제 발생
 
-- COEP로 인해 출처가 다른 리소스를 사용할 수 없음
+- COEP로 인해 출처가 다른 리소스를 사용할 수 없다
 - 해결
     - by 클로드
         
-        `SharedArrayBuffer`와 특정 url로 시작하는 리소스를 사용해야 할 경우, 서버 측에서 CORS(Cross-Origin Resource Sharing) 설정 변경 필요
+        `SharedArrayBuffer`와 특정 url로 시작하는 리소스를 사용해야 할 경우, 서버 측에서 CORS(Cross-Origin Resource Sharing) 설정 변경이 필요하다
         
         Amazon S3에서 CORS를 설정:
 
-        1. S3 권한의 버킷 정책 편집기에 다음 내용 추가
+        1. S3 권한의 버킷 정책 편집기에 다음 내용을 추가한다.
         
         ```json
         {
@@ -63,7 +63,7 @@
         }
         
         ```
-        2. CORS 규칙을 추가:
+        2. CORS 규칙을 추가한다:
         
         ```xml
         <?xml version="1.0" encoding="UTF-8"?>
@@ -76,17 +76,17 @@
         </CORSConfiguration>
         
         ```
-        주의할 점: `SharedArrayBuffer`는 HTTPS 환경에서만 작동.
-            - 로컬환경 테스트 불가
+        주의할 점: `SharedArrayBuffer`는 HTTPS 환경에서만 작동한다.
+            - 로컬환경 테스트 불가하다.
         
 - **해결방안(COOP, COEP)**
     - by claude
        
-        COOP와 COEP 정책이 적용시, S3 버킷에 다음과 같은 추가 헤더를 설정 필요:
+        COOP와 COEP 정책이 적용시, S3 버킷에 다음과 같은 추가 헤더를 설정해야 한다.:
         
         ```
         Cross-Origin-Opener-Policy: same-origin
         Cross-Origin-Embedder-Policy: require-corp
         
         ```
-        1. 메타데이터 값과 키값에 추가
+        1. 메타데이터 값과 키값에 추가한다
