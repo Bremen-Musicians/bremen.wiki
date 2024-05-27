@@ -3,7 +3,7 @@
 
 ```
 /**
- * 1. 인스턴스 만들어 놓을 것(instance.tsx)>따라서 임포트 인스턴스해서 사용
+ * 1. 인스턴스(instance.tsx)를 만들어 놓은 후, 임포트하여 사용한다.
  */
 
 import { instance } from "@/api/instance";
@@ -24,7 +24,7 @@ const fetchProblemCrawl = async ({ problemId }: FetchProblemCrawlRequest) => {
 };
 
 /**post-1번
- * 데이터 저장 필요하면 .then()에 useState이용
+ * 데이터 저장이 필요할경우 .then()에 useState에 이용한다.
  */
 instance
   .post<FetchRegistHelpRequest>("/help/waitqueue", data)
@@ -55,13 +55,13 @@ instance
 ```tsx
 /**
  * 1. useState
- * - const 내용 바꾸기(set 내용 바뀌면 set 없는 애 순차적으로 바뀜)
- * - 내용 바뀌면 재렌더링
+ * - const 내용 교체에 사용한다.(set~으로 값을 설정 시, 첫번째 인자가 바뀐다.)
+ * - 내용이 바뀔 시 재렌더링이 일어난다.
  *
  * 2. useEffect
- * - 최초 렌더링 시 내부 콜백함수 실행
- * - 2번째 매개변수([]내부 변수) 변하면 실행&재렌더링
- * - 너무 많은 렌더링 막기 위해 사용
+ * - 최초 렌더링 시 내부 콜백함수가 실행된다.
+ * - 2번째 매개변수([]내부 변수)가 변하면 실행과 재렌더링이 일어난다.
+ * - 너무 많은 렌더링을 막기 위해 사용된다.
  */
 
 import { useEffect, useState } from "react";
@@ -71,7 +71,7 @@ setSender("sender");
 
 /**useEffect */
 useEffect(() => {
-  //콜백함수 아무거나
+  //콜백함수
   instance
     .get<ChatRoomInfo>(`/chat/room/${roomId}`)
     .then(({ data }: { data: ChatRoomInfo }) => {
@@ -83,7 +83,7 @@ useEffect(() => {
 ```
 
 - 상태끌어올리기(State Lifting)
-    - 목적: 부모 컴포넌트에서 자식 컴포넌트의 정보를 가져오고 싶음
+    - 목적: 부모 컴포넌트에서 자식 컴포넌트의 정보를 가져오고 싶다.
     - 방법
         1. 부모 컴포넌트에서 정보를 가져와서 관리할 변수를 useState를 이용해 만든다.
         2. 자식컴포넌트의 값으로 변수를 변환시킬 함수를 만든다.
@@ -142,3 +142,5 @@ useEffect(() => {
             };
             export default Child;
             ```
+## 참고자료
+[React 공식문서](https://ko.legacy.reactjs.org/docs/hooks-intro.html)
