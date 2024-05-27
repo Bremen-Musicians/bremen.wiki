@@ -116,4 +116,5 @@ const bears = useStore(useBearStore, (state) => state.bears)
 ```
 
 ## 참고자료
-[zustand 공식문서](https://docs.pmnd.rs/zustand/integrations/persisting-store-data#usage-in-next.js)
+[zustand 공식문서](https://docs.pmnd.rs/zustand/integrations/persisting-store-data#usage-in-next.js)  
+[zustand + next.js written by conrad.log 블로그](https://velog.io/@yhg0337/zustand-Nextjs-%EC%8B%9C%EC%9E%91%EA%B3%84%EA%B8%B0)
