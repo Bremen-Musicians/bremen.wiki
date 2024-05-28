@@ -7,7 +7,7 @@
 ### Cause
 
 - lombok의 @Getter 어노테이션에서 primitive boolean filed 생성시 ‘is-’로 생성
-- 자바빈 표준 규약(JavaBean Specific ation)에 따른 관례에 따라,
+- 자바빈 표준 규약(JavaBean Specification)에 따른 관례에 따라,
     - property가 boolean 타입일 때, getter 메서드의 이름을 “is”로 시작하도록 권장
 
 ### Solution
